@@ -7,7 +7,7 @@
 <img src="https://img.shields.io/badge/AI_use_disclosed-111111?style=for-the-badge" alt="AI use disclosed">
 </p>
 
-I'm a recruiter, career educator, and program designer with more than twenty years across HR and workforce development. I don't have a coding background, and I don't pretend to. I build free, private learning tools with AI in the open, and I show exactly how.
+I'm an HR professional, career educator, and program designer with more than twenty years in HR, recruiting, and workforce development. I don't have a coding background, and I don't pretend to. I build free, private learning tools with AI in the open, and I show exactly how.
 
 ## Try the tools
 
