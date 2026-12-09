@@ -1,8 +1,11 @@
-<img src="https://transformationwhisperer.github.io/assets/img/megan-oconnor-headshot.jpg" alt="Megan O'Connor" width="140" align="right">
+<img src="assets/profile-banner.jpg" alt="Talent Transformation Whisperer logo and a portrait of Megan O'Connor, SHRM-CP, CPRW, beside the words Career Readiness with Ethical AI. Human led. AI assisted. Learner tested." width="100%">
 
-# Megan O'Connor, SHRM-CP, CPRW
-
-**Career readiness with ethical AI. Human led. AI assisted. Learner tested.**
+<p>
+<img src="https://img.shields.io/badge/Free_tools-F5B60A?style=for-the-badge&labelColor=111111" alt="Free tools">
+<img src="https://img.shields.io/badge/No_accounts-111111?style=for-the-badge" alt="No accounts">
+<img src="https://img.shields.io/badge/Nothing_stored-F5B60A?style=for-the-badge&labelColor=111111" alt="Nothing stored">
+<img src="https://img.shields.io/badge/AI_use_disclosed-111111?style=for-the-badge" alt="AI use disclosed">
+</p>
 
 I'm a recruiter, career educator, and program designer with more than twenty years across HR and workforce development. I don't have a coding background, and I don't pretend to. I build free, private learning tools with AI in the open, and I show exactly how.
 
