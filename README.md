@@ -44,6 +44,7 @@ I work across Claude, Microsoft Copilot, ChatGPT, NotebookLM, and Synthesia, eac
 <a href="https://transformwithttw.com/"><img src="https://img.shields.io/badge/transformwithttw.com-F5B60A?style=for-the-badge&labelColor=111111" alt="Website: transformwithttw.com"></a>
 <a href="https://www.linkedin.com/in/megan-rose-msml/"><img src="https://img.shields.io/badge/LinkedIn-111111?style=for-the-badge" alt="LinkedIn"></a>
 <a href="https://www.youtube.com/@TalentTransformationWhisperer"><img src="https://img.shields.io/badge/YouTube-111111?style=for-the-badge" alt="YouTube"></a>
+<a href="https://www.facebook.com/profile.php?id=61574837350801"><img src="https://img.shields.io/badge/Facebook-F5B60A?style=for-the-badge&labelColor=F5B60A&color=F5B60A" alt="Facebook"></a>
 <a href="mailto:support@transformwithttw.com"><img src="https://img.shields.io/badge/support@transformwithttw.com-F5B60A?style=for-the-badge&labelColor=111111" alt="Email support@transformwithttw.com"></a>
 </p>
 
