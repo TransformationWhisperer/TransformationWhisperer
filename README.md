@@ -19,7 +19,7 @@ Free, no accounts, no cookies, and nothing you type is stored.
 | [Fair Ready](https://transformationwhisperer.github.io/fair-ready/) | Students and community job seekers preparing for a career fair | [Design note](https://transformationwhisperer.github.io/builds/fair-ready/) |
 | [Everything Counts](https://transformationwhisperer.github.io/everything-counts/) | Caregivers, volunteers, and anyone returning to work | [Design note](https://transformationwhisperer.github.io/builds/everything-counts/) |
 | [Service to Story](https://transformationwhisperer.github.io/service-to-story/) | Service members and veterans translating their skills | [Design note](https://transformationwhisperer.github.io/builds/service-to-story/) |
-| [Walk Your Own Queue](https://transformationwhisperer.github.io/walk-your-own-queue/) | HR leaders auditing their own application process | |
+| [Walk Your Own Queue](https://transformationwhisperer.github.io/walk-your-own-queue/) | HR leaders auditing their own application process | [Where it came from](https://transformationwhisperer.github.io/builds/behind-the-queue/) |
 
 ### How I build with AI
 
